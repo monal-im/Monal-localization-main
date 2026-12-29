@@ -400,6 +400,7 @@
 "Display Only Placeholder" = "Exibir Apenas o Texto Padrão";
 /* quicksy country */
 "Djibouti" = "Djibouti";
+"DNSSEC bug in iOS/macOS" = "Erro DNSSEC em iOS/macOS";
 "Do you really want to block this contact? You won't receive any messages from this contact." = "Deseja realmente bloquear este contato? Não receberá nenhuma mensagem desse contato.";
 "Do you really want to clear all messages exchanged in this conversation? If using OMEMO you won't even be able to load them from your server again." = "Deseja realmente limpar todas as mensagens trocadas nesta conversa? Se usar OMEMO não será capaz até mesmo de carregá-las a partir do seu servidor novamente.";
 "Do you really want to delete this key?" = "Deseja realmente apagar esta chave?";
@@ -1331,6 +1332,7 @@
 "Unexpected mam preferences result" = "Resultado inesperado das preferências do mam";
 "Unexpected server response: invalid PEP config form" = "Resposta inesperada do servidor: formulário de configuração PEP inválido";
 "Unexpected server response: missing required fields in PEP config form" = "Resposta inesperada do servidor: campos obrigatórios ausentes no formulário de configuração PEP";
+"Unfortunately iOS (and probably also macOS) has a bug that stops DNSSEC from working at all. You can read more about this at https://monal-im.org/dnssec. You'll have to turn of DNSSEC in the settings to make sure you can connect to your XMPP server until Apple fixes this bug." = "Unfortunately iOS (and probably also macOS) has a bug that stops DNSSEC from working at all. You can read more about this at https://monal-im.org/dnssec. You'll have to turn of DNSSEC in the settings to make sure you can connect to your XMPP server until Apple fixes this bug.";
 /* quicksy country */
 "United Arab Emirates" = "Emirados Árabes Unidos";
 /* quicksy country */
@@ -1492,5 +1494,5 @@
 "📷 An Image" = "📷 Uma imagem";
 "🔗 A Link" = "🔗 Uma ligação";
 "🛜 Decentralized Network :\nLeverages the decentralized nature of XMPP, avoiding central servers and increasing your digital sovereignty.\n\n🌐 Data privacy :\nWe do not sell or track information for external parties (nor for anyone else).\n\n🔐 End-to-end encryption :\nSecure multi-end messaging using the OMEMO protocol.\n\n👨‍💻 Open Source :\nThe app's source code is publicly available for audit and contribution." = "🛜 Rede Descentralizada :\nAproveita a natureza descentralizada do XMPP, evitando servidores centrais e aumentando a sua soberania digital.\n\n🌐 Privacidade de dados :\nNão vendemos ou rastreamos informações para terceiros (nem para mais ninguém).\n\n🔐 Criptografia de ponta a ponta :\nMensagens multi-end seguras usando o protocolo OMEMO.\n\n👨 💻 Código aberto :\nO código-fonte da app está disponível publicamente para auditoria e contribuição.";
-"DNSSEC bug in iOS/macOS" = "Erro DNSSEC em iOS/macOS";
-"Unfortunately iOS (and probably also macOS) has a bug that stops DNSSEC from working at all. You can read more about this at https://monal-im.org/dnssec. You'll have to turn of DNSSEC in the settings to make sure you can connect to your XMPP server until Apple fixes this bug." = "Unfortunately iOS (and probably also macOS) has a bug that stops DNSSEC from working at all. You can read more about this at https://monal-im.org/dnssec. You'll have to turn of DNSSEC in the settings to make sure you can connect to your XMPP server until Apple fixes this bug.";
+/* OMEMO warning shown inside chat view */
+"OMEMO: Detected new identity key for already known device of %@ having id %@. New identity ignored because this likely is an attack!" = "OMEMO: Detected new identity key for already known device of %@ having id %@. New identity ignored because this likely is an attack!";

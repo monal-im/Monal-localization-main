@@ -892,6 +892,8 @@
 /* OMEMO warning shown inside chat view */
 "OMEMO: Detected new %@ device with id: %@" = "OMEMO: Se detectó un nuevo dispositivo %1$@ con id: %2$@";
 /* OMEMO warning shown inside chat view */
+"OMEMO: Detected new identity key for already known device of %@ having id %@. New identity ignored because this likely is an attack!" = "OMEMO: Detected new identity key for already known device of %1$@ having id %2$@. New identity ignored because this likely is an attack!";
+/* OMEMO warning shown inside chat view */
 "OMEMO: Device %@ is now inactive, because it is no longer advertised by your contact" = "OMEMO: El dispositivo %@ ahora está inactivo, porque tu contacto ya no lo anuncia";
 "On this device" = "En este dispositivo";
 "Online" = "Conectado";
