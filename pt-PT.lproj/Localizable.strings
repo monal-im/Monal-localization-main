@@ -621,7 +621,7 @@
 "Iceland" = "Islândia";
 "If Monal can't show notifications, you will not see alerts when a message arrives. This happens if you tapped 'Decline' when Monal first asked permission. Fix it by going to iOS Settings -> Monal -> Notifications and select 'Allow Notifications'." = "Se o Monal não puder exibir notificações, não verá alertas quando mensagens chegarem. Isto ocorre se clicou em 'Não Permitir' quando o Monal solicitou por permissão para notificações na sua primeira execução. Vá nas configurações do iOS -> Monal -> Notificações e selecione 'Permitir Notificações'.";
 "If this is off your device could not activate push on your xmpp server, make sure to have configured it to support XEP-0357." = "Se esta opção estiver desligada o seu dispositivo não conseguiu ativar o push no seu servidor xmpp, certifique-se de ter configurado o suporte a XEP-0357 no seu servidor.";
-"If this is off, you won't send encrypted messages to members of a group not having any explicitly trusted device once you explicitly trusted/distrusted at least one single device of another member of this group.\nUse with care, because this means you'll have to explicitly trust at least one device of *all* members of a group once you started manually changing the trust of one device of a member of this group (even if you did this in an 1:1 chat with one of the members)!\nGenerally this should only be turned off by members of high risk groups like journalists, activists etc." = "If this is off, you won't send encrypted messages to members of a group not having any explicitly trusted device once you explicitly trusted/distrusted at least one single device of another member of this group.\nUse with care, because this means you'll have to explicitly trust at least one device of *all* members of a group once you started manually changing the trust of one device of a member of this group (even if you did this in an 1:1 chat with one of the members)!\nGenerally this should only be turned off by members of high risk groups like journalists, activists etc.";
+"If this is off, you won't send encrypted messages to members of a group not having any explicitly trusted device once you explicitly trusted/distrusted at least one single device of another member of this group.\nUse with care, because this means you'll have to explicitly trust at least one device of *all* members of a group once you started manually changing the trust of one device of a member of this group (even if you did this in an 1:1 chat with one of the members)!\nGenerally this should only be turned off by members of high risk groups like journalists, activists etc." = "Se isto está desligado, não enviará mensagens encriptadas para membros de um grupo que não tenham um dispositivo confiado uma vez que tenha confiado/desconfiado pelo menos um único dispositivo de outro membro deste grupo.\nUtilize isto com cuidado, porque isto significa que tem que confiar explicitamente pelo menos um dispositivos de *todos* os membros de um grupo quando começar a alterar manualmente a confiança de um dispositivo de um membro deste grupo (ainda que tenha feito isto em uma conversa 1:1 com um dos membros)!\nGeralmente isto dever ser desativado para membros de grupos de alto risco como jornalistas, ativistas etc.";
 "If you turn this on, you will no longer be safe from man-in-the-middle attacks. Such attacks enable the adversary to manipulate your incoming and outgoing messages, add their own OMEMO keys, change your account details and even know or change your password!\n\nYou should rather switch to another server than turning this on." = "Se ativar esta opção, parou de estar seguro de ataques man-in-the-middle. Estes ataques permitem ao adversário manipular as suas mensagens recebidas e enviadas, adicionar a sua própria chave OMEMO, alterar pormenores da sua conta e até mesmo descobrir ou alterar a sua palavra-passe!\n\nDeveria migrar para outro servidor que ative esta opção.";
 "If you want to use audio message you will need to allow access in Settings-> Privacy-> Microphone." = "Se deseja utilizar mensagens de áudio precisará permitir acesso em Configurações -> Privacidade -> Microfone.";
 "Image Upload JPEG-Quality: %@" = "Qualidade do JPEG para Imagens Enviadas: %@";
@@ -673,7 +673,7 @@
 "Just seen" = "Visto agora";
 /* quicksy country */
 "Kazakhstan" = "Cazaquistão";
-"Keep encryption enabled" = "Keep encryption enabled";
+"Keep encryption enabled" = "Manter encriptação ativada";
 /* quicksy country */
 "Kenya" = "Quênia";
 "Keys of %@" = "Chaves de %@";
@@ -689,8 +689,8 @@
 "Kyrgyzstan" = "Quirguistão";
 /* quicksy country */
 "Lao P.D.R." = "República Democrática Popular do Laos";
-"Last incoming push: %@" = "Last incoming push: %@";
-"Last incoming push: unknown" = "Last incoming push: unknown";
+"Last incoming push: %@" = "Última atualização recebida: %@";
+"Last incoming push: unknown" = "Última atualização recebida: desconhecido";
 "Last seen: %@" = "Visto por último: %@";
 "Last seen: %d days ago" = "Visto pela última vez: %d dias atrás";
 "Last seen: %d hours ago" = "Visto pela última vez: %d horas atrás";
@@ -729,7 +729,7 @@
 "Loading Data" = "A carregar dados";
 "Loading more Messages from Server" = "A carregar mais mensagens do servidor";
 "Loading omemo bundles" = "A carregar conjuntos de chaves OMEMO";
-"Loading omemo bundles: %@ / %@" = "A carregar conjuntos de chaves OMEMO: %1$@ / %2$@";
+"Loading omemo bundles: %@ / %@" = "Carregar conjuntos omemo: %@ / %@";
 "Loading OMEMO keys" = "A carregar chaves OMEMO";
 "Location Access Needed" = "Acesso à localização requerido";
 "Log in to your existing account or register a new account. If required you will find more advanced options in Monal settings." = "Entre na sua conta existente ou registe uma nova conta. Se for necessário, encontrará opções avançadas nas configurações do Monal.";
@@ -791,15 +791,15 @@
 /* quicksy country */
 "Monaco" = "Mônaco";
 "Monal" = "Monal";
-"Monal currently trusts this key, but fingerprints were not compared yet and the contact has not used it for a long time. Consider to disable trust for this key." = "Monal currently trusts this key, but fingerprints were not compared yet and the contact has not used it for a long time. Consider to disable trust for this key.";
+"Monal currently trusts this key, but fingerprints were not compared yet and the contact has not used it for a long time. Consider to disable trust for this key." = "O Monal confia nesta chave, mas as impressões digitais ainda não foram comparadas e o contacto não a utilizou durante muito tempo. Considere desativar a confiança para esta chave.";
 "Monal currently trusts this key, but fingerprints were not compared yet. To increase security, please confirm with the contact that the displayed fingerprints do match before trusting this key!" = "O Monal confia atualmente nesta chave, mas as impressões digitais ainda não foram comparadas. Para aumentar a segurança, confirme com o contato se as impressões digitais exibidas correspondem antes de confiar nesta chave!";
 "Monal did not received a gps location. Please try again later." = "O Monal não recebeu uma localização gps. Por favor, tente novamente mais tarde.";
 "Monal does not have access to your location. Please update the location access in your device's Privacy Settings." = "O Monal não tem acesso à sua localização. Por favor, atualize as configurações de privacidade do seu dispositivo para permitir o acesso à localização.";
 "Monal does not trust this key. Either it was manually disabled or not manually verified while other keys of that contact are verified. You can trust this key by using the toggle element. Please ensure with the contact that fingerprints are matching before trusting this key." = "O Monal não confia nesta chave. Ela pode ter sido desativada manualmente ou não ter sido verificada manualmente enquanto outras chaves desse contato foram verificadas. Pode confiar nesta chave usando o seletor. Certifique-se com o contato de que as impressões digitais correspondem antes de confiar nesta chave.";
 /* Camera permissions missing warning */
 "Monal is not allowed to access the camera" = "O Monal não tem permissão para aceder a câmara";
-"Monal was not able to send any of your attachments: %@" = "Monal was not able to send any of your attachments: %@";
-"Monal was not able to send some of your attachments: %@" = "Monal was not able to send some of your attachments: %@";
+"Monal was not able to send any of your attachments: %@" = "O Monal não conseguiu enviar qualquer um dos seus anexos: %@";
+"Monal was not able to send some of your attachments: %@" = "O Monal não conseguiu enviar alguns dos seus anexos: %@";
 "Monal was not able to send your attachment!" = "Monal was not able to send your attachment!";
 "Monal was not able to send your attachment: %@" = "Monal was not able to send your attachment: %@";
 /* quicksy country */
@@ -925,14 +925,14 @@
 "Password cannot be empty" = "A palavra-passe não pode estar vazia";
 "Password missing" = "Password missing";
 "Passwords don't match!" = "As palavras-passe não correspondem!";
-"Patch level: %@" = "Patch level: %@";
+"Patch level: %@" = "Nível de patch: %@";
 "Permission Requested" = "Permissão solicitada";
 /* quicksy country */
 "Peru" = "Peru";
 /* quicksy country */
 "Philippines" = "Filipinas";
 "Photos" = "Fotos";
-"Pin Chat" = "Pin Chat";
+"Pin Chat" = "Afixar Conversa";
 "Play Sounds" = "Reproduzir sons";
 "Please add a new account under settings first. If you already added your account you may need to enable it under settings" = "Por favor, adicione uma nova conta em configurações primeiro. Se já adicionou a sua conta, pode ser necessário habilitá-la nas configurações";
 "Please Allow Audio Access" = "Por favor, permita acesso ao áudio";
@@ -993,7 +993,7 @@
 "Recipient" = "Destinatário";
 "Reconnecting..." = "A reconectar...";
 "Recording audio" = "Gravação de áudio";
-"Recording failed: " = "Recording failed: ";
+"Recording failed: " = "Falha na gravação: ";
 "Recording succeeded" = "Recording succeeded";
 "Red x-mark shield:" = "Escudo vermelho da marca x:";
 "Refreshing..." = "Refrescante...";
