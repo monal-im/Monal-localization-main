@@ -791,7 +791,7 @@
 /* quicksy country */
 "Monaco" = "Mônaco";
 "Monal" = "Monal";
-"Monal currently trusts this key, but fingerprints were not compared yet and the contact has not used it for a long time. Consider to disable trust for this key." = "O Monal confia nesta chave, mas as impressões digitais ainda não foram comparadas e o contacto não a utilizou durante muito tempo. Considere desativar a confiança para esta chave.";
+"Monal currently trusts this key, but fingerprints were not compared yet and the contact has not used it for a long time. Consider to disable trust for this key." = "O Monal confia nesta chave, mas as impressões digitais ainda não foram comparadas e o contacto não a utiliza há muito tempo. Considere desativar a confiança para esta chave.";
 "Monal currently trusts this key, but fingerprints were not compared yet. To increase security, please confirm with the contact that the displayed fingerprints do match before trusting this key!" = "O Monal confia atualmente nesta chave, mas as impressões digitais ainda não foram comparadas. Para aumentar a segurança, confirme com o contato se as impressões digitais exibidas correspondem antes de confiar nesta chave!";
 "Monal did not received a gps location. Please try again later." = "O Monal não recebeu uma localização gps. Por favor, tente novamente mais tarde.";
 "Monal does not have access to your location. Please update the location access in your device's Privacy Settings." = "O Monal não tem acesso à sua localização. Por favor, atualize as configurações de privacidade do seu dispositivo para permitir o acesso à localização.";
@@ -1239,7 +1239,7 @@
 "This contact is already in your contact list" = "Este contato já está na sua lista de contatos";
 "This contact may not support OMEMO encrypted messages. Please try again in a few seconds." = "This contact may not support OMEMO encrypted messages. Please try again in a few seconds.";
 "This contact may not support OMEMO encrypted messages. Please try to enable encryption again in a few seconds, if you think this is wrong." = "Este contato pode não suportar mensagens criptografadas OMEMO. Por favor, tente ativar a criptografia novamente em alguns segundos, se acha que isto está errado.";
-"This contact suddenly changed from an encrypted private group to an unencrypted public channel! Please contact the administrator of that group/channel if you think this is wrong." = "This contact suddenly changed from an encrypted private group to an unencrypted public channel! Please contact the administrator of that group/channel if you think this is wrong.";
+"This contact suddenly changed from an encrypted private group to an unencrypted public channel! Please contact the administrator of that group/channel if you think this is wrong." = "Este contacto subitamente mudou de um canal privado encriptado para um canal público não encriptado! Por favor contacte o administrador desse grupo/canal se acha que isto está errado.";
 /* Crash report error dialog */
 "This device is not configured to send email." = "Este dispositivo não está configurado para enviar e-mails.";
 "This invitation will expire on %@" = "Este convite expirará em %@";
@@ -1248,7 +1248,7 @@
 "This key belongs to this device and cannot be removed or disabled!" = "Esta chave pertence a este dispositivo e não pode ser removida ou desativada!";
 "This key is trusted and verified by manually comparing fingerprints. To stop trusting this key, use the toggle element." = "Esta chave é confiável e verificada comparando manualmente as impressões digitais. Para parar de confiar nessa chave, use o elemento de alternância.";
 "This key is trusted, but the contact does not use it anymore. Consider to disable trust for this key." = "Esta chave é confiável, mas o contato não a usa mais. Considere desativar a confiança para esta chave.";
-"This key is trusted, but the contact has not used it for a long time. Consider to disable trust for this key." = "This key is trusted, but the contact has not used it for a long time. Consider to disable trust for this key.";
+"This key is trusted, but the contact has not used it for a long time. Consider to disable trust for this key." = "Esta chave é confiada, mas o contacto não a utiliza há muito tempo. Considere desativar a confiança para esta chave.";
 "This means your call is encrypted and the remote party was verified using OMEMO encryption.\nBut since you did not manually verify the callee's OMEMO fingerprints, your or the callee's XMPP server could possibly have inserted their own OMEMO keys to Man-In-The-Middle you." = "Isto significa que a sua chamada foi criptografada e a parte remota foi verificada usando a criptografia OMEMO.\nMas como não verificou manualmente as impressões digitais OMEMO do receptor, o seu servidor XMPP ou o servidor XMPP do receptor poderia ter inserido as suas próprias chaves OMEMO para lhe fazer um Man-In-The-Middle.";
 "This means your call is encrypted and the remote party was verified using OMEMO encryption.\nYou manually verified the used OMEMO keys and no Man-In-The-Middle can take place." = "Isto significa que a sua chamada foi criptografada e a parte remota foi verificada usando a criptografia OMEMO.\nVerificou manualmente as chaves OMEMO usadas e nenhum Man-In-The-Middle pode ocorrer.";
 "This means your call is encrypted, but the remote party could not be verified using OMEMO encryption.\nYour or the callee's XMPP server could possibly Man-In-The-Middle you." = "Isto significa que a sua chamada está criptografada, mas a parte remota não pôde ser verificada usando a criptografia OMEMO.\nSeu servidor XMPP ou o do receptor pode possivelmente fazer Man-In-The-Middle consigo.";
@@ -1268,7 +1268,7 @@
 "This will clear the whole chat history of this account from this device." = "Isto limpará todo o histórico de chat desta conta deste dispositivo.";
 "This will delete this account and the associated data from the server and this device. Data might still be retained on other devices, though." = "This will delete this account and the associated data from the server and this device. Data might still be retained on other devices, though.";
 "This will make calls possible even if your XMPP server does not provide a TURN server." = "Isto possibilitará chamadas mesmo que o seu servidor XMPP não forneça um servidor TURN.";
-"This will now send your current location to all participants in this chat." = "This will now send your current location to all participants in this chat.";
+"This will now send your current location to all participants in this chat." = "Isto agora enviará a sua localização atual para todos os participantes nesta conversa.";
 "This will remove the current avatar image and revert this group/channel to the default one." = "Isto removerá a imagem do avatar atual e reverterá este grupo/canal para o padrão.";
 "This will remove this account and the associated data from this device." = "Isto removerá esta conta e os dados associados deste dispositivo.";
 "Timeout Error" = "Erro de Tempo Limite Atingido";
@@ -1296,7 +1296,7 @@
 "Trusted and verified key" = "Chave confiável e verificada";
 "Trusted but removed key" = "Chave confiável, mas removida";
 "Trusted but unused key" = "Chave confiável, mas não utilizada";
-"Trusted but unverified and unused key" = "Trusted but unverified and unused key";
+"Trusted but unverified and unused key" = "Chave confiada mas não verificada e inutilizada";
 "Trusted but unverified key" = "Chave confiável, mas não verificada";
 "Try nevertheless" = "Tente mesmo assim";
 /* quicksy country */
