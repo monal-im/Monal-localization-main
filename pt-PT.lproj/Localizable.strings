@@ -151,7 +151,7 @@
 "Autodelete all messages older than" = "Apagar automaticamente todas mensagens com mais que";
 "Autofocus text input on chat open" = "Focar automaticamente o campo de texto ao abrir conversa";
 /* OMEMO warning shown inside chat view */
-"automatically trusted" = "automatically trusted";
+"automatically trusted" = "confiado automaticamente";
 "Avatar" = "Avatar";
 /* quicksy country */
 "Azerbaijan" = "Azerbaijão";
@@ -288,7 +288,7 @@
 "Congo" = "Congo";
 "Connected: %@" = "Conectado: %@";
 "Connecting..." = "A conectar...";
-"Connectivity issues" = "Connectivity issues";
+"Connectivity issues" = "Problemas de conexão";
 /* server details */
 "Considerations for Server Administrators" = "Considerações para Administradores de Servidores";
 "Contact and Group/Channel Jids are usually in the format: name@domain.tld" = "JIDs de Contatos e Grupos/Canais são normalmente no formato: nome@dominio.tld";
@@ -317,11 +317,11 @@
 "Could not change password" = "Não foi possível alterar palavra-passe";
 "Could not change password: your account is currently not connected" = "Não foi possível alterar a palavra-passe: a sua conta não está conectada no momento";
 "Could not change the password" = "Não foi possível alterar a palavra-passe";
-"Could not configure (new) group '%@': config option '%@' not available!" = "Could not configure (new) group '%@': config option '%@' not available!";
+"Could not configure (new) group '%@': config option '%@' not available!" = "Não foi possível configurar grupo (novo) '%1$@': opção de configuração '%2$@' não está disponível!";
 "Could not configure group '%@'" = "Não foi possível configurar o grupo '%@'";
 "Could not configure group '%@': timeout" = "Não foi possível configurar o grupo '%@': tempo limite atingido";
 "Could not create group '%@': timeout" = "Não foi possível criar o grupo '%@': tempo limite atingido";
-"Could not decrypt because you didn't trust the sender's device %u." = "Could not decrypt because you didn't trust the sender's device %u.";
+"Could not decrypt because you didn't trust the sender's device %u." = "Não foi possível desencriptar porque não confiou no dispositivo do dispositivo do remetente %u.";
 "Could not decrypt message" = "Não foi possível descriptografar a mensagem";
 "Could not fetch (all) old messages for this chat from your server archive. Please try again later. %@" = "Não foi possível buscar (todas) mensagens anteriores para esta conversa a partir do arquivo no seu servidor. Por favor, tente novamente mais tarde. %@";
 "Could not fetch messages" = "Não foi possível buscar mensagens";
@@ -382,7 +382,7 @@
 "Destroying group..." = "A destruir grupo...";
 "Details..." = "Pormenores...";
 /* OMEMO warning shown as notification */
-"Detected a new %@ omemo device on your account: %@" = "Detected a new %@ omemo device on your account: %@";
+"Detected a new %@ omemo device on your account: %@" = "Um novo dispositivo omemo %1$@ detetado na sua conta: %2$@";
 "Detected ongoing MITM attack via SSDP, aborting authentication and disabling account to limit damage. You should try to reenable your account once you are in a clean networking environment again." = "Detetado ataque MITM em andamento via SSDP, abortando a autenticação e desativando a conta para limitar os danos. Deve tentar reativar a sua conta quando estiver num ambiente de rede limpo novamente.";
 "Device ID: " = "ID do Dispositivo: ";
 "Device Locked" = "Dispositivo Bloqueado";
@@ -497,8 +497,8 @@
 "Even more to customize!" = "Ainda mais para personalizar!";
 "Every new contact will have encryption enabled, but already known contacts will preserve their encryption settings.\nGenerally this should never be turned off by members of high risk groups like journalists, activists etc." = "Cada contacto novo terá encriptação ativa, mas contactos já conhecidos irão preservar as suas configurações de encriptação.\nGeralmente isto nunca deve ser desligado por membros de grupos de alto risco como jornalistas, ativistas etc.";
 "Failed to block contact %@" = "Falha ao bloquear o contacto %@";
-"Failed to change affiliation of '%@' in '%@' to '%@'" = "Failed to change affiliation of '%@' in '%@' to '%@'";
-"Failed to change affiliation of '%@' in '%@' to '%@': timeout" = "Failed to change affiliation of '%@' in '%@' to '%@': timeout";
+"Failed to change affiliation of '%@' in '%@' to '%@'" = "Falha ao alterar a afiliação de '%1$@' em '%2$@' para '%3$@'";
+"Failed to change affiliation of '%@' in '%@' to '%@': timeout" = "Falha ao alterar a afiliação de '%1$@' em '%2$@' para '%3$@': tempo limite excedido";
 "Failed to copy downloaded file into cache directory: %@" = "Falha ao copiar o ficheiro descarregado para o diretório de cache: %@";
 "Failed to create invitation for %@" = "Falha ao criar um convite para %@";
 "Failed to create invitation, unknown error: %@" = "Falha ao criar convite, erro desconhecido: %@";
@@ -525,10 +525,10 @@
 "Failed to publish avatar image for group/channel %@" = "Failed to publish avatar image for group/channel %@";
 "Failed to publish own avatar" = "Falha ao publicar o próprio avatar";
 "Failed to publish own nickname" = "Falha ao publicar o próprio apelido";
-"Failed to query for new messages for Group/Channel (catchup) %@" = "Failed to query for new messages for Group/Channel (catchup) %@";
+"Failed to query for new messages for Group/Channel (catchup) %@" = "Falha ao consultar para novas mensagens do Grupo/Canal (atualização) %@";
 "Failed to query for new messages on account %@" = "Falha ao consultar novas mensagens na conta %@";
 "Failed to query newest stanzaid for account %@" = "Falha ao consultar o Stanza ID mais recente para a conta %@";
-"Failed to query newest stanzaid for Group/Channel %@" = "Failed to query newest stanzaid for Group/Channel %@";
+"Failed to query newest stanzaid for Group/Channel %@" = "Falha ao consultar o mais recente stanzaid para o Grupo/Canal %@";
 "Failed to remove bookmark for Group/Channel: %@" = "Falha ao remover o marcador para Grupo/Canal: %@";
 "Failed to save bookmark for Group/Channel: %@" = "Falha ao gravar o favorito para Grupo/Canal: %@";
 "Failed to save groupchat bookmarks" = "Falha ao gravar os favoritos do groupchat";
@@ -885,9 +885,9 @@
 /* quicksy country */
 "Oman" = "Omã";
 /* OMEMO warning shown inside chat view */
-"OMEMO: Detected new %@ device with id: %@" = "OMEMO: Detected new %@ device with id: %@";
+"OMEMO: Detected new %@ device with id: %@" = "OMEMO: Novo dispositivo %1$@ detetado com id: %2$@";
 /* OMEMO warning shown inside chat view */
-"OMEMO: Device %@ is now inactive, because it is no longer advertised by your contact" = "OMEMO: Device %@ is now inactive, because it is no longer advertised by your contact";
+"OMEMO: Device %@ is now inactive, because it is no longer advertised by your contact" = "OMEMO: O dispositivo %@ agora está inativo, porque já não é anunciado pelo seu contacto";
 "On this device" = "Neste dispositivo";
 "Online" = "Online";
 "Only contacts" = "Somente contatos";
@@ -1205,12 +1205,12 @@
 "The resource '%@' has the following capabilities:" = "O recurso '%@' tem os seguintes recursos:";
 "The selectable XMPP servers are public servers which are not affiliated to Monal. This registration page is provided for convenience only." = "Os servidores XMPP selecionáveis são servidores públicos que não são afiliados ao Monal. Esta página de registo é fornecida apenas para conveniência.";
 "The server does not support blocking (XEP-0191)." = "O servidor não suporta bloqueio (XEP-0191).";
-"The server tried to bind you to jid '%@', but you configured '%@', disabling account!" = "The server tried to bind you to jid '%@', but you configured '%@', disabling account!";
+"The server tried to bind you to jid '%@', but you configured '%@', disabling account!" = "O servidor tentou vinculá-lo ao jid '%1$@', mas configurou '%2$@', a desativar conta!";
 "The UDP logger allows you to livestream the log to the configured IP." = "O registrador UDP permite que transmita o log em direto ao IP configurado.";
 "The UDP logger allows you to livestream the log to the configured IP. Please use a secure key when streaming over the internet!\n[Learn how to receive the log stream](https://github.com/monal-im/Monal/wiki/Introduction-to-Monal-Logging#stream-the-log)." = "O registrador UDP permite que transmita o log em direto ao IP configurado. Use uma chave segura ao transmitir pela Internet!\n[Saiba como receber o fluxo de log](https://github.com/monal-im/Monal/wiki/Introduction-to-Monal-Logging#stream-the-log).";
-"The user %@ (%@) denied your contact request. You can try again, if you think this was a mistake." = "The user %@ (%@) denied your contact request. You can try again, if you think this was a mistake.";
-"The user %@ (%@) removed you from their contact list. You can send out a new contact request, if you think this was a mistake." = "The user %@ (%@) removed you from their contact list. You can send out a new contact request, if you think this was a mistake.";
-"The user %@ (%@) wants to add you to their contact list" = "The user %@ (%@) wants to add you to their contact list";
+"The user %@ (%@) denied your contact request. You can try again, if you think this was a mistake." = "O utilizador %1$@ (%2$@) negou o seu pedido de contacto. Pode tentar novamente, se acha que isto foi um erro.";
+"The user %@ (%@) removed you from their contact list. You can send out a new contact request, if you think this was a mistake." = "O utilizador %1$@ (%2$@) removeu-o da sua lista de contactos. Se pode enviar um novo pedido de contacto, se acha que isto foi um erro.";
+"The user %@ (%@) wants to add you to their contact list" = "O utilizador %1$@ (%2$@) quer adicioná-lo à lista de contactos do mesmo";
 "The username does not need to have an @ symbol. Please try again." = "O nome de utilizador não precisa ter um símbolo @. Por favor, tente novamente.";
 "There is no configured email account. Please email info@monal-im.org ." = "Não há conta de e-mail configurada. Por favor, envie um e-mail para info@monal-im.org .";
 "There was a SASL error on the server." = "Ocorreu um erro de SASL no servidor.";
@@ -1292,7 +1292,7 @@
 "Trinidad and Tobago" = "Trinidad e Tobago";
 "Trust Key" = "Chave de Confiança";
 /* OMEMO warning shown inside chat view */
-"trusted" = "trusted";
+"trusted" = "confiado";
 "Trusted and verified key" = "Chave confiável e verificada";
 "Trusted but removed key" = "Chave confiável, mas removida";
 "Trusted but unused key" = "Chave confiável, mas não utilizada";
@@ -1332,7 +1332,7 @@
 "Unexpected mam preferences result" = "Resultado inesperado das preferências do mam";
 "Unexpected server response: invalid PEP config form" = "Resposta inesperada do servidor: formulário de configuração PEP inválido";
 "Unexpected server response: missing required fields in PEP config form" = "Resposta inesperada do servidor: campos obrigatórios ausentes no formulário de configuração PEP";
-"Unfortunately iOS (and probably also macOS) has a bug that stops DNSSEC from working at all. You can read more about this at https://monal-im.org/dnssec. You'll have to turn of DNSSEC in the settings to make sure you can connect to your XMPP server until Apple fixes this bug." = "Unfortunately iOS (and probably also macOS) has a bug that stops DNSSEC from working at all. You can read more about this at https://monal-im.org/dnssec. You'll have to turn of DNSSEC in the settings to make sure you can connect to your XMPP server until Apple fixes this bug.";
+"Unfortunately iOS (and probably also macOS) has a bug that stops DNSSEC from working at all. You can read more about this at https://monal-im.org/dnssec. You'll have to turn of DNSSEC in the settings to make sure you can connect to your XMPP server until Apple fixes this bug." = "Infelizmente o iOS (e provavelmente macOS também) tem um erro que impede o DNSSEC de funcionar totalmente. Pode ler mais sobre isto em https://monal-im.org/dnssec. Tem que ativar DNSSEC nas definições para certificar-se que pode conectar o seu servidor XMPP até que a Apple corrija este erro.";
 /* quicksy country */
 "United Arab Emirates" = "Emirados Árabes Unidos";
 /* quicksy country */
@@ -1348,7 +1348,7 @@
 "Unread Messages Below" = "Mensagens não lidas abaixo";
 "unsupported" = "sem apoio";
 /* OMEMO warning shown inside chat view */
-"untrusted" = "untrusted";
+"untrusted" = "não confiado";
 "Untrusted key" = "Chave não confiável";
 "Upload Error" = "Erro de Upload";
 "Upload files to the server to share with others. (Maximum allowed size of files reported by the server: %@)" = "Carregar ficheiros no servidor para partilhar com outras pessoas. (Tamanho máximo permitido dos ficheiros relatados pelo servidor: %@)";
@@ -1371,7 +1371,7 @@
 "Username" = "Nome de utilizador";
 "Username missing" = "Nome de utilizador ausente";
 "Uses TLS client certificates for authentication" = "Uses TLS client certificates for authentication";
-"Using the ping button will reveal your JID(s) to our push servers!" = "Using the ping button will reveal your JID(s) to our push servers!";
+"Using the ping button will reveal your JID(s) to our push servers!" = "Utilizar o botão de ping revelará o(s) seu(s) JID(s) para os nossos servidores de envio!";
 /* quicksy country */
 "Uzbekistan" = "Uzbequistão";
 /* quicksy country */
@@ -1383,12 +1383,12 @@
 "Verify your phone number" = "Verificar o seu número de telefone";
 "Version" = "Versão";
 /* server details */
-"version %@%@" = "version %1$@%2$@";
+"version %@%@" = "versão %@%@";
 "Very old app version" = "Versão desatualizada da aplicação";
 /* quicksy country */
 "Viet Nam" = "Vietnã";
 /* muc affiliation */
-"Visitor" = "Visitor";
+"Visitor" = "Visitante";
 "Waiting for GPS signal" = "A aguardar o sinal de GPS";
 /* quicksy country */
 "Wallis and Futuna" = "Wallis e Futuna";
@@ -1438,7 +1438,7 @@
 "XMPP protocol extension for sending application-level pings over XML streams." = "Extensão do protocolo XMPP para enviar pings no nível da aplicação por fluxos XML.";
 "XMPP Roster Error" = "Erro de lista XMPP";
 "XMPP server domain not valid!" = "Domínio do servidor XMPP não é válido!";
-"XMPP stream error %@: %@" = "Erro de fluxo XMPP %@: %@";
+"XMPP stream error %@: %@" = "Erro de fluxo XMPP %1$@: %2$@";
 "XMPP stream error: %@" = "Erro de fluxo XMPP: %@";
 "Yellow checkmark shield:" = "Escudo de marca de seleção amarelo:";
 /* quicksy country */
@@ -1450,9 +1450,9 @@
 "You are trying to call '%@' (%@), but this contact can be reached using different accounts. Please select the account you want to place the outgoing call with." = "Está a tentar ligar para '%@' (%@), mas este contato pode ser contatado usando contas diferentes. Selecione a conta com a qual deseja fazer a chamada.";
 "You are using an out of date version of this app." = "Está a usar uma versão desatualizada desta app.";
 "You can customize even more, just use the button below to open the settings." = "Pode personalizar ainda mais, basta usar o botão abaixo para abrir as configurações.";
-"You currently aren't allowed to write messages in this Channel." = "You currently aren't allowed to write messages in this Channel.";
+"You currently aren't allowed to write messages in this Channel." = "Atualmente não tem permissão para escrever mensagens para este Canal.";
 "You did not grant Monal to access your location." = "Não concedeu ao Monal o acesso à sua localização.";
-"You don't have voice in this chat" = "You don't have voice in this chat";
+"You don't have voice in this chat" = "Não tem voz nesta conversa";
 "You got banned from group/channel: %@" = "Foi banido do grupo/canal: %@";
 "You got kicked from group/channel: %@" = "Foi expulso do grupo/canal: %@";
 "You got removed from group/channel: %@" = "Foi removido do grupo/canal: %@";
@@ -1463,7 +1463,7 @@
 "You restored an iCloud backup of Monal, please open the app to reenable this account." = "You restored an iCloud backup of Monal, please open the app to reenable this account.";
 "You should trust a key when you have verified it. Verify by comparing the key below to the one on your contact's screen. Double tap onto a fingerprint to copy to clipboard." = "Deve confiar numa chave depois de verificá-la. Verifique comparando a chave abaixo com a do ecrã do seu contacto. Toque duas vezes numa impressão digital para copiar para a área de transferência.";
 "You tried to call contact '%@' but this contact could not be found in your contact list." = "Tentou ligar para o contacto '%@', mas este contacto não pôde ser encontrado na sua lista de contactos.";
-"You were granted voice in this channel." = "You were granted voice in this channel.";
+"You were granted voice in this channel." = "Garantiram-lhe voz neste canal.";
 "You will no longer receive messages from this conversation" = "Não receberá mais mensagens desta conversa";
 "You will receive subsequent messages from this conversation" = "Receberá mensagens subsequentes desta conversa";
 "Your account must be enabled and connected, to be removed from the server!" = "Your account must be enabled and connected, to be removed from the server!";
@@ -1472,12 +1472,12 @@
 "Your contact may not support calls. Your call might never reach its destination." = "O seu contacto pode não oferecer apoio a chamadas. A sua chamada pode nunca chegar ao seu destino.";
 "Your entered XMPP ID is missing the domain" = "O seu ID XMPP inserido não tem o domínio";
 "Your entered XMPP ID is missing the username" = "O seu ID XMPP inserido não tem o nome de utilizador";
-"Your server announced channel-binding types but did not offer any SCRAM-PLUS methods. This is likely an ongoing man-in-the-middle attack (but could also be a server misconfiguration), disabling account!" = "Your server announced channel-binding types but did not offer any SCRAM-PLUS methods. This is likely an ongoing man-in-the-middle attack (but could also be a server misconfiguration), disabling account!";
+"Your server announced channel-binding types but did not offer any SCRAM-PLUS methods. This is likely an ongoing man-in-the-middle attack (but could also be a server misconfiguration), disabling account!" = "O seu servidor anunciou tipos vinculativos ao canal mas não ofereceu métodos SCRAM-PLUS. Isto é provavelmente um ataque de homem no meio (mas também pode ser uma má configuração de servidor), a desativar conta!";
 "Your server does not provide a MUC component." = "O seu servidor não fornece um componente MUC.";
 "Your server does not support MAM (XEP-0313). That means you could frequently miss incoming messages!! You should switch your server or talk to the server admin to enable this!" = "O seu servidor não apoia MAM (XEP-0313). Isso significa que pode perder mensagens recebidas com frequência!! Deve mudar o seu servidor ou falar com o administrador do servidor para ativar isto!";
 "Your server does not support PUSH (XEP-0357). That means you have to manually open the app to retrieve new incoming messages!! You should switch your server or talk to the server admin to enable this!" = "O seu servidor não apoia PUSH (XEP-0357). Isso significa que precisa abrir manualmente a app para recuperar novas mensagens recebidas!! Deve mudar o seu servidor ou falar com o administrador do servidor para ativar isto!";
 "Your server does not support Stream Management (XEP-0198). That means your outgoing messages can get lost frequently!! You should switch your server or talk to the server admin to enable this!" = "O seu servidor não apoia Stream Management (XEP-0198). Isso significa que as suas mensagens enviadas podem perder-se com frequência!! Deve mudar o seu servidor ou falar com o administrador do servidor para ativar isto!";
-"Your server offered SCRAM-PLUS methods, but did not announce any channel-binding types using XEP-0440 which is mandatory by XEP-0388. This is either an ongoing man-in-the-middle attack or a server misconfiguration, disabling account!" = "Your server offered SCRAM-PLUS methods, but did not announce any channel-binding types using XEP-0440 which is mandatory by XEP-0388. This is either an ongoing man-in-the-middle attack or a server misconfiguration, disabling account!";
+"Your server offered SCRAM-PLUS methods, but did not announce any channel-binding types using XEP-0440 which is mandatory by XEP-0388. This is either an ongoing man-in-the-middle attack or a server misconfiguration, disabling account!" = "O seu servidor ofereceu métodos SCRAM-PLUS, mas não anunciou qualquer tipos de vinculação de canal usando XEP-0440 que é obrigatório por XEP-0388. Isto é um ataque de homem no meio ou uma má configuração de servidor, a desativar conta!";
 "Your status" = "O seu estado";
 "Your XMPP jid should be in in the format user@domain.tld. For special configurations, use manual setup." = "O seu jid XMPP deve estar no formato user@domain.tld. Para configurações especiais, use a configuração manual.";
 /* quicksy country */
@@ -1495,4 +1495,4 @@
 "🔗 A Link" = "🔗 Uma ligação";
 "🛜 Decentralized Network :\nLeverages the decentralized nature of XMPP, avoiding central servers and increasing your digital sovereignty.\n\n🌐 Data privacy :\nWe do not sell or track information for external parties (nor for anyone else).\n\n🔐 End-to-end encryption :\nSecure multi-end messaging using the OMEMO protocol.\n\n👨‍💻 Open Source :\nThe app's source code is publicly available for audit and contribution." = "🛜 Rede Descentralizada :\nAproveita a natureza descentralizada do XMPP, evitando servidores centrais e aumentando a sua soberania digital.\n\n🌐 Privacidade de dados :\nNão vendemos ou rastreamos informações para terceiros (nem para mais ninguém).\n\n🔐 Criptografia de ponta a ponta :\nMensagens multi-end seguras usando o protocolo OMEMO.\n\n👨 💻 Código aberto :\nO código-fonte da app está disponível publicamente para auditoria e contribuição.";
 /* OMEMO warning shown inside chat view */
-"OMEMO: Detected new identity key for already known device of %@ having id %@. New identity ignored because this likely is an attack!" = "OMEMO: Detected new identity key for already known device of %@ having id %@. New identity ignored because this likely is an attack!";
+"OMEMO: Detected new identity key for already known device of %@ having id %@. New identity ignored because this likely is an attack!" = "OMEMO: Nova chave de identidade detetada para um dispositivo já reconhecido %1$@ com o id %2$@. Nova identidade ignorada porque isto é provavelmente um ataque!";
